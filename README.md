@@ -19,7 +19,6 @@ An opinionated Laravel starter kit with React, Inertia, and TypeScript, preconfi
 - Destructive DB commands blocked in production, HTTPS forced in production
 - Query builder macros: `filterWhere`, `filterStartWith`, `filterContain`, `filterDate`
 - Laravel Debugbar for local debugging
-- `laravel/vet` Composer plugin for dependency supply-chain auditing
 
 ## Create a new project
 
@@ -77,14 +76,6 @@ The one-click login buttons only appear in the `local` environment. Seeded users
 | `composer ci:check`    | Frontend check, TypeScript check, and `composer test` |
 | `bun run check`        | Vite+ format and lint for the frontend                |
 | `bun run types:check`  | TypeScript type check                                 |
-
-## Dependency auditing
-
-Create the trust file once, then commit `vet.json`:
-
-```bash
-vendor/bin/vet --init
-```
 
 ## License
 
